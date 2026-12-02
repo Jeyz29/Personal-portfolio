@@ -44,7 +44,7 @@ export const PORTFOLIO_DATA: Record<Language, PortfolioContent> = {
       {
         id: 'kromaticos-multi-llm-hub',
         title: 'Plataforma Multi-LLM y Hub de Generación de IA',
-        role: 'Desarrollador Frontend · Kromaticos',
+        role: 'Desarrollador Full-Stack · Kromaticos',
         description:
           'Aplicación web centralizada que unifica múltiples Modelos de Lenguaje (LLMs) de texto y motores de generación de imágenes en un único espacio de trabajo con memoria de contexto dinámica.',
         technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'APIs de LLMs', 'Figma'],
@@ -85,7 +85,7 @@ export const PORTFOLIO_DATA: Record<Language, PortfolioContent> = {
       },
       {
         id: 'exp-kromaticos',
-        role: 'Pasantía en Desarrollo Frontend',
+        role: 'Pasantía en Desarrollo Full-Stack',
         company: 'Kromaticos',
         period: 'Diciembre 2025 – Marzo 2026',
         description:
@@ -178,7 +178,7 @@ export const PORTFOLIO_DATA: Record<Language, PortfolioContent> = {
       {
         id: 'kromaticos-multi-llm-hub',
         title: 'Multi-LLM Platform & AI Generation Hub',
-        role: 'Frontend Developer · Kromaticos',
+        role: 'Full-Stack Developer · Kromaticos',
         description:
           'Centralized web application unifying multiple text Large Language Models (LLMs) and image generation engines within a single workspace featuring dynamic chat context memory.',
         technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'LLM APIs', 'Figma'],
@@ -219,7 +219,7 @@ export const PORTFOLIO_DATA: Record<Language, PortfolioContent> = {
       },
       {
         id: 'exp-kromaticos',
-        role: 'Frontend Development Intern',
+        role: 'Full-Stack Development Intern',
         company: 'Kromaticos',
         period: 'December 2025 – March 2026',
         description:
